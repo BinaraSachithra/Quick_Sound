@@ -67,8 +67,13 @@ android/app/src/main/
 
 ## UI
 
+# Black theme
 ![Black theme](screenshots/dark.jpeg)
+
+# Light theme
 ![Light theme](screenshots/light.jpeg)
+
+# App Icon
 ![App Icon](screenshots/App_Icon.jpeg)
 
 ## Author
