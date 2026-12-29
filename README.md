@@ -25,7 +25,7 @@ A lightweight Flutter app for Android that adjusts your phone's volume from the 
 ## Getting Started
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/BinaraSachithra/quick_sound.git
 cd quick_sound
 flutter pub get
 flutter run
@@ -64,6 +64,12 @@ android/app/src/main/
 - Ringtone and notification volume are linked on some phones.
 - Do Not Disturb may block ringtone changes.
 - Call volume cannot be muted, and Bluetooth headset calls may not respond.
+
+## UI
+
+![Black theme](screenshots/dark.jpeg)
+![Light theme](screenshots/light.jpeg)
+![App Icon](screenshots/App_Icon.jpeg)
 
 ## Author
 
